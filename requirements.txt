@@ -1,0 +1,33 @@
+# ==============================================================================
+# PIP REQUIREMENTS BLUEPRINT
+# This manifest maps out the external open-source engines required for data
+# science, mathematical computation, rendering, and dashboard delivery.
+# ==============================================================================
+
+# NUMPY: Short for "Numerical Python". It provides the core mathematical foundation 
+# for data science, handling multi-dimensional arrays, matrices, and fast vector math.
+numpy
+
+# PANDAS: The absolute gold-standard data manipulation tool. It introduces the 
+# "DataFrame" structure (think of it like a supercharged, programmable Excel sheet inside your code).
+pandas
+
+# MATPLOTLIB: Python's fundamental 2D charting library. It takes rows of raw numbers 
+# and compiles them into static graphic windows, lines, shapes, and bars.
+matplotlib
+
+# PLOTLY: A modern visualization engine that compiles data into responsive web layouts. 
+# It lets users zoom, pan, and hover over individual charts directly inside a web browser.
+plotly
+
+# SEABORN: Built on top of Matplotlib, it provides an easier interface and 
+# beautiful, polished visual styles for rendering statistical graphics.
+seaborn
+
+# GUNICORN: Short for "Green Unicorn". A high-performance production web server 
+# used to safely broadcast python web apps (like Streamlit) over a network link.
+gunicorn
+
+# STREAMLIT: A framework designed to turn standard data analysis scripts 
+# into interactive, user-facing web dashboard applications using pure Python code.
+streamlit
